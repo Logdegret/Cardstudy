@@ -1,0 +1,372 @@
+[
+  {
+    "id": "motoe-vocab-detective-unit",
+    "title": "MOTOE Vocab + Mystery & Detective Terms",
+    "cards": [
+      {
+        "id": "motoe-averted",
+        "term": "Averted",
+        "definition": "To turn away, and go off path.",
+        "status": "new"
+      },
+      {
+        "id": "motoe-altercation",
+        "term": "Altercation",
+        "definition": "A heated or angry dispute.",
+        "status": "new"
+      },
+      {
+        "id": "motoe-peremptory",
+        "term": "Peremptory",
+        "definition": "Leaving no opportunity for denial or refusal.",
+        "status": "new"
+      },
+      {
+        "id": "motoe-laboriously",
+        "term": "Laboriously",
+        "definition": "Requiring extreme care and much attention to detail.",
+        "status": "new"
+      },
+      {
+        "id": "motoe-caprice",
+        "term": "Caprice",
+        "definition": "A sudden and unaccountable change of mood.",
+        "status": "new"
+      },
+      {
+        "id": "motoe-gesticulated",
+        "term": "Gesticulated",
+        "definition": "To emphasize words and use hand gestures.",
+        "status": "new"
+      },
+      {
+        "id": "motoe-coquetry",
+        "term": "Coquetry",
+        "definition": "Flirtatious behavior.",
+        "status": "new"
+      },
+      {
+        "id": "motoe-lamentations",
+        "term": "Lamentations",
+        "definition": "The passionate expression of grief.",
+        "status": "new"
+      },
+      {
+        "id": "motoe-monotonous",
+        "term": "Monotonous",
+        "definition": "Lacking in variety.",
+        "status": "new"
+      },
+      {
+        "id": "motoe-vexatious",
+        "term": "Vexatious",
+        "definition": "Distressing and bothersome.",
+        "status": "new"
+      },
+      {
+        "id": "motoe-inertia",
+        "term": "Inertia",
+        "definition": "A tendency to do nothing or to remain unchanged.",
+        "status": "new"
+      },
+      {
+        "id": "motoe-instigator",
+        "term": "Instigator",
+        "definition": "A person who urges or provokes others.",
+        "status": "new"
+      },
+      {
+        "id": "motoe-adroit",
+        "term": "Adroit",
+        "definition": "Clever and skillful.",
+        "status": "new"
+      },
+      {
+        "id": "motoe-latent",
+        "term": "Latent",
+        "definition": "Present but not visible.",
+        "status": "new"
+      },
+      {
+        "id": "motoe-furtive",
+        "term": "Furtive",
+        "definition": "Sly and surreptitious.",
+        "status": "new"
+      },
+      {
+        "id": "motoe-demur",
+        "term": "Demur",
+        "definition": "To avoid doing something based on personal objections.",
+        "status": "new"
+      },
+      {
+        "id": "motoe-rotundity",
+        "term": "Rotundity",
+        "definition": "Roundness of a three-dimensional object.",
+        "status": "new"
+      },
+      {
+        "id": "motoe-deferential",
+        "term": "Deferential",
+        "definition": "Respectful.",
+        "status": "new"
+      },
+      {
+        "id": "motoe-truculent",
+        "term": "Truculent",
+        "definition": "Savagely brutal, fierce, and cruel.",
+        "status": "new"
+      },
+      {
+        "id": "motoe-perfunctory",
+        "term": "Perfunctory",
+        "definition": "Lacking interest, care, and enthusiasm.",
+        "status": "new"
+      },
+      {
+        "id": "motoe-meager",
+        "term": "Meager",
+        "definition": "Lacking in quality.",
+        "status": "new"
+      },
+      {
+        "id": "motoe-acquiesced",
+        "term": "Acquiesced",
+        "definition": "Accepted something reluctantly.",
+        "status": "new"
+      },
+      {
+        "id": "motoe-defiance",
+        "term": "Defiance",
+        "definition": "A strong and recognizable disobedience.",
+        "status": "new"
+      },
+      {
+        "id": "motoe-deprecating",
+        "term": "Deprecating",
+        "definition": "Expressing disapproval.",
+        "status": "new"
+      },
+      {
+        "id": "motoe-nebulous",
+        "term": "Nebulous",
+        "definition": "Unclear.",
+        "status": "new"
+      },
+      {
+        "id": "motoe-vehemence",
+        "term": "Vehemence",
+        "definition": "The display of passion.",
+        "status": "new"
+      },
+      {
+        "id": "motoe-inarticulate",
+        "term": "Inarticulate",
+        "definition": "Unable to speak or express something.",
+        "status": "new"
+      },
+      {
+        "id": "motoe-grope",
+        "term": "Grope",
+        "definition": "To search for something in an awkward manner.",
+        "status": "new"
+      },
+      {
+        "id": "motoe-unobtrusive",
+        "term": "Unobtrusive",
+        "definition": "Not attracting attention to yourself.",
+        "status": "new"
+      },
+      {
+        "id": "motoe-elucidated",
+        "term": "Elucidated",
+        "definition": "Explained and made clear.",
+        "status": "new"
+      },
+      {
+        "id": "detective-accusation",
+        "term": "Accusation",
+        "definition": "A statement that places blame on a specific person or persons.",
+        "status": "new"
+      },
+      {
+        "id": "detective-alias",
+        "term": "Alias",
+        "definition": "An alternate name used to conceal identity.",
+        "status": "new"
+      },
+      {
+        "id": "detective-alibi",
+        "term": "Alibi",
+        "definition": "An explanation that removes a person from the scene of a crime when it occurred.",
+        "status": "new"
+      },
+      {
+        "id": "detective-autopsy",
+        "term": "Autopsy",
+        "definition": "The medical examination of a corpse to determine cause or causes of death.",
+        "status": "new"
+      },
+      {
+        "id": "detective-booking",
+        "term": "Booking",
+        "definition": "The process whereby a suspect is officially arrested and charged with a crime.",
+        "status": "new"
+      },
+      {
+        "id": "detective-charges",
+        "term": "Charges",
+        "definition": "Specific crime or crimes a person is accused of.",
+        "status": "new"
+      },
+      {
+        "id": "detective-clue",
+        "term": "Clue",
+        "definition": "Anything that sheds light on a particular case.",
+        "status": "new"
+      },
+      {
+        "id": "detective-crime-of-passion",
+        "term": "Crime of Passion",
+        "definition": "A crime committed in a rage of anger, hatred, revenge, or similar emotion.",
+        "status": "new"
+      },
+      {
+        "id": "detective-culprit",
+        "term": "Culprit",
+        "definition": "The bad guy; criminal.",
+        "status": "new"
+      },
+      {
+        "id": "detective-deduction",
+        "term": "Deduction",
+        "definition": "A conclusion reached through a logical progression of steps.",
+        "status": "new"
+      },
+      {
+        "id": "detective-defense",
+        "term": "Defense",
+        "definition": "The argument made to show the innocence of the accused person.",
+        "status": "new"
+      },
+      {
+        "id": "detective-evidence",
+        "term": "Evidence",
+        "definition": "Material that will prove innocence or guilt.",
+        "status": "new"
+      },
+      {
+        "id": "detective-eyewitness",
+        "term": "Eyewitness",
+        "definition": "Someone who actually observes a crime and/or criminal.",
+        "status": "new"
+      },
+      {
+        "id": "detective-habeas-corpus",
+        "term": "Habeas Corpus",
+        "definition": "The accuser has to produce a body in order to hold a suspect.",
+        "status": "new"
+      },
+      {
+        "id": "detective-homicide",
+        "term": "Homicide",
+        "definition": "The act of murder.",
+        "status": "new"
+      },
+      {
+        "id": "detective-hunch",
+        "term": "Hunch",
+        "definition": "A guess; instinct.",
+        "status": "new"
+      },
+      {
+        "id": "detective-inquest",
+        "term": "Inquest",
+        "definition": "Legal questioning concerning a particular event or action.",
+        "status": "new"
+      },
+      {
+        "id": "detective-manslaughter",
+        "term": "Manslaughter",
+        "definition": "Accidental killing.",
+        "status": "new"
+      },
+      {
+        "id": "detective-misdemeanor",
+        "term": "Misdemeanor",
+        "definition": "A minor offense.",
+        "status": "new"
+      },
+      {
+        "id": "detective-modus-operandi",
+        "term": "Modus Operandi",
+        "definition": "The method of operation, or M.O., that a criminal employs during crimes.",
+        "status": "new"
+      },
+      {
+        "id": "detective-morgue",
+        "term": "Morgue",
+        "definition": "A city government building where dead bodies are kept during investigations.",
+        "status": "new"
+      },
+      {
+        "id": "detective-motive",
+        "term": "Motive",
+        "definition": "The reason for committing a crime.",
+        "status": "new"
+      },
+      {
+        "id": "detective-perpetrator",
+        "term": "Perpetrator",
+        "definition": "An offender; criminal.",
+        "status": "new"
+      },
+      {
+        "id": "detective-post-mortem",
+        "term": "Post Mortem",
+        "definition": "The report from an autopsy.",
+        "status": "new"
+      },
+      {
+        "id": "detective-premeditation",
+        "term": "Premeditation",
+        "definition": "Deliberate intent to perform a crime before it occurs.",
+        "status": "new"
+      },
+      {
+        "id": "detective-red-herring",
+        "term": "Red Herring",
+        "definition": "A false clue that usually misleads the reader and often the detective.",
+        "status": "new"
+      },
+      {
+        "id": "detective-sleuth",
+        "term": "Sleuth",
+        "definition": "A detective.",
+        "status": "new"
+      },
+      {
+        "id": "detective-surveillance",
+        "term": "Surveillance",
+        "definition": "Constant visual or electronic monitoring of a person's activities.",
+        "status": "new"
+      },
+      {
+        "id": "detective-suspect",
+        "term": "Suspect",
+        "definition": "Someone who may have reason to have committed a specific crime.",
+        "status": "new"
+      },
+      {
+        "id": "detective-victim",
+        "term": "Victim",
+        "definition": "A person who is hurt or killed as a result of a criminal act.",
+        "status": "new"
+      }
+    ],
+    "stats": {
+      "correct": 0,
+      "attempts": 0
+    }
+  }
+]
