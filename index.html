@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cardwise Study</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <aside class="sidebar" aria-label="Decks">
+        <div class="brand">
+          <div class="mark" aria-hidden="true">C</div>
+          <div>
+            <h1>Cardwise</h1>
+            <p id="deck-count">0 decks</p>
+          </div>
+        </div>
+
+        <div class="deck-actions">
+          <button id="new-deck" class="primary" type="button">New Deck</button>
+          <button id="export-decks" type="button">Export</button>
+          <label class="file-button">
+            Import
+            <input id="import-decks" type="file" accept="application/json" />
+          </label>
+        </div>
+
+        <div id="deck-list" class="deck-list"></div>
+      </aside>
+
+      <section class="workspace">
+        <header class="topbar">
+          <div>
+            <label for="deck-title" class="field-label">Deck</label>
+            <input id="deck-title" class="title-input" autocomplete="off" />
+          </div>
+          <div class="topbar-actions">
+            <button id="shuffle" type="button">Shuffle</button>
+            <button id="reset-progress" type="button">Reset</button>
+          </div>
+        </header>
+
+        <nav class="mode-tabs" aria-label="Study mode">
+          <button class="tab active" data-mode="cards" type="button">Cards</button>
+          <button class="tab" data-mode="learn" type="button">Learn</button>
+          <button class="tab" data-mode="write" type="button">Write</button>
+          <button class="tab" data-mode="test" type="button">Test</button>
+          <button class="tab" data-mode="match" type="button">Match</button>
+          <button class="tab" data-mode="edit" type="button">Edit</button>
+        </nav>
+
+        <section class="stats" aria-label="Deck progress">
+          <div><span id="stat-cards">0</span><small>cards</small></div>
+          <div><span id="stat-known">0</span><small>known</small></div>
+          <div><span id="stat-practice">0</span><small>practice</small></div>
+          <div><span id="stat-score">0%</span><small>accuracy</small></div>
+        </section>
+
+        <section id="cards-view" class="view active-view">
+          <div class="study-card" id="flash-card" tabindex="0" role="button" aria-label="Flip card">
+            <div class="card-face">
+              <span id="flash-side" class="side-label">Term</span>
+              <p id="flash-text"></p>
+            </div>
+          </div>
+          <div class="card-controls">
+            <button id="prev-card" type="button">Back</button>
+            <button id="flip-card" class="primary" type="button">Flip</button>
+            <button id="next-card" type="button">Next</button>
+          </div>
+          <div class="confidence-row">
+            <button id="needs-practice" type="button">Practice</button>
+            <button id="mark-known" type="button">Known</button>
+          </div>
+        </section>
+
+        <section id="learn-view" class="view">
+          <div class="prompt-block">
+            <span class="side-label">Choose</span>
+            <h2 id="learn-prompt"></h2>
+          </div>
+          <div id="learn-options" class="option-grid"></div>
+          <p id="learn-feedback" class="feedback" aria-live="polite"></p>
+        </section>
+
+        <section id="write-view" class="view">
+          <div class="prompt-block">
+            <span class="side-label">Write</span>
+            <h2 id="write-prompt"></h2>
+          </div>
+          <form id="write-form" class="answer-form">
+            <input id="write-answer" placeholder="Answer" autocomplete="off" />
+            <button class="primary" type="submit">Check</button>
+          </form>
+          <p id="write-feedback" class="feedback" aria-live="polite"></p>
+          <button id="write-skip" type="button">Skip</button>
+        </section>
+
+        <section id="test-view" class="view">
+          <div id="test-list" class="test-list"></div>
+          <div class="test-actions">
+            <button id="grade-test" class="primary" type="button">Grade</button>
+            <button id="new-test" type="button">New Test</button>
+          </div>
+          <p id="test-feedback" class="feedback" aria-live="polite"></p>
+        </section>
+
+        <section id="match-view" class="view">
+          <div id="match-board" class="match-board"></div>
+          <div class="match-footer">
+            <span id="match-status">0 pairs</span>
+            <button id="new-match" type="button">New Match</button>
+          </div>
+        </section>
+
+        <section id="edit-view" class="view">
+          <div class="bulk-tools">
+            <button id="add-card" class="primary" type="button">Add Card</button>
+            <button id="paste-cards" type="button">Paste List</button>
+            <button id="delete-deck" class="danger" type="button">Delete Deck</button>
+          </div>
+          <div id="editor-list" class="editor-list"></div>
+        </section>
+      </section>
+    </main>
+
+    <dialog id="paste-dialog">
+      <form method="dialog" class="dialog-card">
+        <h2>Paste Cards</h2>
+        <textarea id="paste-input" rows="9" placeholder="term - definition&#10;term, definition&#10;term [tab] definition"></textarea>
+        <div class="dialog-actions">
+          <button value="cancel" type="submit">Cancel</button>
+          <button id="apply-paste" class="primary" value="default" type="button">Add Cards</button>
+        </div>
+      </form>
+    </dialog>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
